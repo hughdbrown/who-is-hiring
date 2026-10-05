@@ -1,4 +1,11 @@
-#!/usr/bin/env python3
+#!/usr/bin/env -S uv run --script
+# /// script
+# requires-python = ">=3.13"
+# dependencies = [
+#     "click",
+# ]
+# ///
+
 import logging
 import os
 from pathlib import Path
@@ -23,7 +30,7 @@ logger = logging.getLogger()
 
 
 def process_child(text, items, company_re, i):
-    if (m := RUST_RE.search(text)):
+    if RUST_RE.search(text):
         if company_re:
             if company_re.search(text):
                 #print(text)

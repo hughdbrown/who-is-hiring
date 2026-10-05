@@ -1,0 +1,18 @@
+[project]
+name = "who-is-hiring"
+version = "0.1.0"
+description = "Download and analyze Hacker News \"Who Is Hiring?\" posts"
+requires-python = ">=3.13"
+dependencies = [
+    "beautifulsoup4",
+    "click",
+    "lxml",
+    "requests",
+]
+
+[dependency-groups]
+dev = ["ruff==0.5.6"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py313"
