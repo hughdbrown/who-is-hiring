@@ -33,6 +33,19 @@ uv run ./preprocess-who-is-hiring.py
 uv run ./extract-rust-postings.py
 ```
 
+# Just recipes
+A [`justfile`](justfile) wraps the common tasks (`just` with no arguments lists them):
+
+```sh
+just test               # ruff check + byte-compile every tracked .py file
+just edit [files...]    # open files in $EDITOR (default: the pipeline scripts)
+just deploy             # test, then symlink the scripts into ~/.local/bin (override with BIN=...)
+just run                # download, flatten, and scan the threads
+just refresh 2026 11    # delete one month's cached data, then run (zero-padded month)
+just brag               # rebuild the brag videos
+just sync               # uv sync --dev
+```
+
 # Linting
 ```sh
 uv run --dev ruff check .
