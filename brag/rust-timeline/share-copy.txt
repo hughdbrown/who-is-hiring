@@ -1,0 +1,1 @@
+Which companies keep coming back to HN to hire Rust engineers? 10x Genomics asked in 44 of 89 monthly threads, with OneSignal close behind at 42. One pipe: extract-rust-postings.py | analyze-data.py.

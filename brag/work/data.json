@@ -1,0 +1,1676 @@
+{
+ "series": [
+  {
+   "date": "2019-01-01",
+   "file": "hacker-news-2019-01-01.txt",
+   "total": 768,
+   "rust": 21,
+   "share": 0.027
+  },
+  {
+   "date": "2019-02-01",
+   "file": "hacker-news-2019-02-01.txt",
+   "total": 695,
+   "rust": 21,
+   "share": 0.03
+  },
+  {
+   "date": "2019-03-01",
+   "file": "hacker-news-2019-03-01.txt",
+   "total": 750,
+   "rust": 23,
+   "share": 0.031
+  },
+  {
+   "date": "2019-04-01",
+   "file": "hacker-news-2019-04-01.txt",
+   "total": 744,
+   "rust": 21,
+   "share": 0.028
+  },
+  {
+   "date": "2019-05-01",
+   "file": "hacker-news-2019-05-01.txt",
+   "total": 819,
+   "rust": 22,
+   "share": 0.027
+  },
+  {
+   "date": "2019-06-01",
+   "file": "hacker-news-2019-06-01.txt",
+   "total": 664,
+   "rust": 24,
+   "share": 0.036
+  },
+  {
+   "date": "2019-07-01",
+   "file": "hacker-news-2019-07-01.txt",
+   "total": 761,
+   "rust": 26,
+   "share": 0.034
+  },
+  {
+   "date": "2019-08-01",
+   "file": "hacker-news-2019-08-01.txt",
+   "total": 730,
+   "rust": 20,
+   "share": 0.027
+  },
+  {
+   "date": "2019-09-01",
+   "file": "hacker-news-2019-09-01.txt",
+   "total": 609,
+   "rust": 21,
+   "share": 0.034
+  },
+  {
+   "date": "2019-10-01",
+   "file": "hacker-news-2019-10-01.txt",
+   "total": 720,
+   "rust": 24,
+   "share": 0.033
+  },
+  {
+   "date": "2019-11-01",
+   "file": "hacker-news-2019-11-01.txt",
+   "total": 632,
+   "rust": 25,
+   "share": 0.04
+  },
+  {
+   "date": "2019-12-01",
+   "file": "hacker-news-2019-12-01.txt",
+   "total": 588,
+   "rust": 23,
+   "share": 0.039
+  },
+  {
+   "date": "2020-01-01",
+   "file": "hacker-news-2020-01-01.txt",
+   "total": 575,
+   "rust": 21,
+   "share": 0.037
+  },
+  {
+   "date": "2020-02-01",
+   "file": "hacker-news-2020-02-01.txt",
+   "total": 581,
+   "rust": 24,
+   "share": 0.041
+  },
+  {
+   "date": "2020-03-01",
+   "file": "hacker-news-2020-03-01.txt",
+   "total": 648,
+   "rust": 22,
+   "share": 0.034
+  },
+  {
+   "date": "2020-04-01",
+   "file": "hacker-news-2020-04-01.txt",
+   "total": 458,
+   "rust": 14,
+   "share": 0.031
+  },
+  {
+   "date": "2020-05-01",
+   "file": "hacker-news-2020-05-01.txt",
+   "total": 500,
+   "rust": 19,
+   "share": 0.038
+  },
+  {
+   "date": "2020-06-01",
+   "file": "hacker-news-2020-06-01.txt",
+   "total": 508,
+   "rust": 15,
+   "share": 0.03
+  },
+  {
+   "date": "2020-07-01",
+   "file": "hacker-news-2020-07-01.txt",
+   "total": 540,
+   "rust": 19,
+   "share": 0.035
+  },
+  {
+   "date": "2020-08-01",
+   "file": "hacker-news-2020-08-01.txt",
+   "total": 643,
+   "rust": 28,
+   "share": 0.044
+  },
+  {
+   "date": "2020-09-01",
+   "file": "hacker-news-2020-09-01.txt",
+   "total": 601,
+   "rust": 24,
+   "share": 0.04
+  },
+  {
+   "date": "2020-10-01",
+   "file": "hacker-news-2020-10-01.txt",
+   "total": 712,
+   "rust": 21,
+   "share": 0.029
+  },
+  {
+   "date": "2020-11-01",
+   "file": "hacker-news-2020-11-01.txt",
+   "total": 694,
+   "rust": 23,
+   "share": 0.033
+  },
+  {
+   "date": "2020-12-01",
+   "file": "hacker-news-2020-12-01.txt",
+   "total": 688,
+   "rust": 28,
+   "share": 0.041
+  },
+  {
+   "date": "2021-01-01",
+   "file": "hacker-news-2021-01-01.txt",
+   "total": 706,
+   "rust": 30,
+   "share": 0.042
+  },
+  {
+   "date": "2021-02-01",
+   "file": "hacker-news-2021-02-01.txt",
+   "total": 941,
+   "rust": 35,
+   "share": 0.037
+  },
+  {
+   "date": "2021-03-01",
+   "file": "hacker-news-2021-03-01.txt",
+   "total": 905,
+   "rust": 38,
+   "share": 0.042
+  },
+  {
+   "date": "2021-04-01",
+   "file": "hacker-news-2021-04-01.txt",
+   "total": 879,
+   "rust": 33,
+   "share": 0.038
+  },
+  {
+   "date": "2021-05-01",
+   "file": "hacker-news-2021-05-01.txt",
+   "total": 849,
+   "rust": 37,
+   "share": 0.044
+  },
+  {
+   "date": "2021-06-01",
+   "file": "hacker-news-2021-06-01.txt",
+   "total": 971,
+   "rust": 39,
+   "share": 0.04
+  },
+  {
+   "date": "2021-07-01",
+   "file": "hacker-news-2021-07-01.txt",
+   "total": 883,
+   "rust": 38,
+   "share": 0.043
+  },
+  {
+   "date": "2021-08-01",
+   "file": "hacker-news-2021-08-01.txt",
+   "total": 839,
+   "rust": 35,
+   "share": 0.042
+  },
+  {
+   "date": "2021-09-01",
+   "file": "hacker-news-2021-09-01.txt",
+   "total": 905,
+   "rust": 51,
+   "share": 0.056
+  },
+  {
+   "date": "2021-10-01",
+   "file": "hacker-news-2021-10-01.txt",
+   "total": 777,
+   "rust": 50,
+   "share": 0.064
+  },
+  {
+   "date": "2021-11-01",
+   "file": "hacker-news-2021-11-01.txt",
+   "total": 946,
+   "rust": 48,
+   "share": 0.051
+  },
+  {
+   "date": "2021-12-01",
+   "file": "hacker-news-2021-12-01.txt",
+   "total": 747,
+   "rust": 56,
+   "share": 0.075
+  },
+  {
+   "date": "2022-01-01",
+   "file": "hacker-news-2022-01-01.txt",
+   "total": 665,
+   "rust": 44,
+   "share": 0.066
+  },
+  {
+   "date": "2022-02-01",
+   "file": "hacker-news-2022-02-01.txt",
+   "total": 807,
+   "rust": 51,
+   "share": 0.063
+  },
+  {
+   "date": "2022-03-01",
+   "file": "hacker-news-2022-03-01.txt",
+   "total": 791,
+   "rust": 46,
+   "share": 0.058
+  },
+  {
+   "date": "2022-04-01",
+   "file": "hacker-news-2022-04-01.txt",
+   "total": 748,
+   "rust": 45,
+   "share": 0.06
+  },
+  {
+   "date": "2022-05-01",
+   "file": "hacker-news-2022-05-01.txt",
+   "total": 762,
+   "rust": 43,
+   "share": 0.056
+  },
+  {
+   "date": "2022-06-01",
+   "file": "hacker-news-2022-06-01.txt",
+   "total": 727,
+   "rust": 50,
+   "share": 0.069
+  },
+  {
+   "date": "2022-07-01",
+   "file": "hacker-news-2022-07-01.txt",
+   "total": 530,
+   "rust": 25,
+   "share": 0.047
+  },
+  {
+   "date": "2022-08-01",
+   "file": "hacker-news-2022-08-01.txt",
+   "total": 638,
+   "rust": 33,
+   "share": 0.052
+  },
+  {
+   "date": "2022-09-01",
+   "file": "hacker-news-2022-09-01.txt",
+   "total": 505,
+   "rust": 32,
+   "share": 0.063
+  },
+  {
+   "date": "2022-10-01",
+   "file": "hacker-news-2022-10-01.txt",
+   "total": 463,
+   "rust": 30,
+   "share": 0.065
+  },
+  {
+   "date": "2022-11-01",
+   "file": "hacker-news-2022-11-01.txt",
+   "total": 530,
+   "rust": 44,
+   "share": 0.083
+  },
+  {
+   "date": "2022-12-01",
+   "file": "hacker-news-2022-12-01.txt",
+   "total": 484,
+   "rust": 28,
+   "share": 0.058
+  },
+  {
+   "date": "2023-01-01",
+   "file": "hacker-news-2023-01-01.txt",
+   "total": 367,
+   "rust": 23,
+   "share": 0.063
+  },
+  {
+   "date": "2023-02-01",
+   "file": "hacker-news-2023-02-01.txt",
+   "total": 441,
+   "rust": 27,
+   "share": 0.061
+  },
+  {
+   "date": "2023-03-01",
+   "file": "hacker-news-2023-03-01.txt",
+   "total": 411,
+   "rust": 24,
+   "share": 0.058
+  },
+  {
+   "date": "2023-04-01",
+   "file": "hacker-news-2023-04-01.txt",
+   "total": 359,
+   "rust": 20,
+   "share": 0.056
+  },
+  {
+   "date": "2023-05-01",
+   "file": "hacker-news-2023-05-01.txt",
+   "total": 345,
+   "rust": 21,
+   "share": 0.061
+  },
+  {
+   "date": "2023-06-01",
+   "file": "hacker-news-2023-06-01.txt",
+   "total": 335,
+   "rust": 19,
+   "share": 0.057
+  },
+  {
+   "date": "2023-07-01",
+   "file": "hacker-news-2023-07-01.txt",
+   "total": 308,
+   "rust": 16,
+   "share": 0.052
+  },
+  {
+   "date": "2023-08-01",
+   "file": "hacker-news-2023-08-01.txt",
+   "total": 350,
+   "rust": 18,
+   "share": 0.051
+  },
+  {
+   "date": "2023-09-01",
+   "file": "hacker-news-2023-09-01.txt",
+   "total": 304,
+   "rust": 15,
+   "share": 0.049
+  },
+  {
+   "date": "2023-10-01",
+   "file": "hacker-news-2023-10-01.txt",
+   "total": 338,
+   "rust": 15,
+   "share": 0.044
+  },
+  {
+   "date": "2023-11-01",
+   "file": "hacker-news-2023-11-01.txt",
+   "total": 367,
+   "rust": 14,
+   "share": 0.038
+  },
+  {
+   "date": "2023-12-01",
+   "file": "hacker-news-2023-12-01.txt",
+   "total": 317,
+   "rust": 16,
+   "share": 0.05
+  },
+  {
+   "date": "2024-01-01",
+   "file": "hacker-news-2024-01-01.txt",
+   "total": 281,
+   "rust": 13,
+   "share": 0.046
+  },
+  {
+   "date": "2024-02-01",
+   "file": "hacker-news-2024-02-01.txt",
+   "total": 343,
+   "rust": 16,
+   "share": 0.047
+  },
+  {
+   "date": "2024-03-01",
+   "file": "hacker-news-2024-03-01.txt",
+   "total": 301,
+   "rust": 21,
+   "share": 0.07
+  },
+  {
+   "date": "2024-04-01",
+   "file": "hacker-news-2024-04-01.txt",
+   "total": 293,
+   "rust": 18,
+   "share": 0.061
+  },
+  {
+   "date": "2024-05-01",
+   "file": "hacker-news-2024-05-01.txt",
+   "total": 402,
+   "rust": 26,
+   "share": 0.065
+  },
+  {
+   "date": "2024-06-01",
+   "file": "hacker-news-2024-06-01.txt",
+   "total": 351,
+   "rust": 21,
+   "share": 0.06
+  },
+  {
+   "date": "2024-07-01",
+   "file": "hacker-news-2024-07-01.txt",
+   "total": 384,
+   "rust": 21,
+   "share": 0.055
+  },
+  {
+   "date": "2024-08-01",
+   "file": "hacker-news-2024-08-01.txt",
+   "total": 328,
+   "rust": 26,
+   "share": 0.079
+  },
+  {
+   "date": "2024-09-01",
+   "file": "hacker-news-2024-09-01.txt",
+   "total": 311,
+   "rust": 23,
+   "share": 0.074
+  },
+  {
+   "date": "2024-10-01",
+   "file": "hacker-news-2024-10-01.txt",
+   "total": 342,
+   "rust": 23,
+   "share": 0.067
+  },
+  {
+   "date": "2024-11-01",
+   "file": "hacker-news-2024-11-01.txt",
+   "total": 325,
+   "rust": 20,
+   "share": 0.062
+  },
+  {
+   "date": "2024-12-01",
+   "file": "hacker-news-2024-12-01.txt",
+   "total": 337,
+   "rust": 18,
+   "share": 0.053
+  },
+  {
+   "date": "2025-01-01",
+   "file": "hacker-news-2025-01-01.txt",
+   "total": 282,
+   "rust": 18,
+   "share": 0.064
+  },
+  {
+   "date": "2025-02-01",
+   "file": "hacker-news-2025-02-01.txt",
+   "total": 410,
+   "rust": 29,
+   "share": 0.071
+  },
+  {
+   "date": "2025-03-01",
+   "file": "hacker-news-2025-03-01.txt",
+   "total": 360,
+   "rust": 19,
+   "share": 0.053
+  },
+  {
+   "date": "2025-04-01",
+   "file": "hacker-news-2025-04-01.txt",
+   "total": 314,
+   "rust": 25,
+   "share": 0.08
+  },
+  {
+   "date": "2025-05-01",
+   "file": "hacker-news-2025-05-01.txt",
+   "total": 307,
+   "rust": 34,
+   "share": 0.111
+  },
+  {
+   "date": "2025-06-01",
+   "file": "hacker-news-2025-06-01.txt",
+   "total": 369,
+   "rust": 32,
+   "share": 0.087
+  },
+  {
+   "date": "2025-07-01",
+   "file": "hacker-news-2025-07-01.txt",
+   "total": 339,
+   "rust": 26,
+   "share": 0.077
+  },
+  {
+   "date": "2025-08-01",
+   "file": "hacker-news-2025-08-01.txt",
+   "total": 312,
+   "rust": 27,
+   "share": 0.087
+  },
+  {
+   "date": "2025-09-01",
+   "file": "hacker-news-2025-09-01.txt",
+   "total": 308,
+   "rust": 20,
+   "share": 0.065
+  },
+  {
+   "date": "2025-10-01",
+   "file": "hacker-news-2025-10-01.txt",
+   "total": 345,
+   "rust": 25,
+   "share": 0.072
+  },
+  {
+   "date": "2025-11-01",
+   "file": "hacker-news-2025-11-01.txt",
+   "total": 390,
+   "rust": 23,
+   "share": 0.059
+  },
+  {
+   "date": "2025-12-01",
+   "file": "hacker-news-2025-12-01.txt",
+   "total": 50,
+   "rust": 2,
+   "share": 0.04
+  },
+  {
+   "date": "2026-01-01",
+   "file": "hacker-news-2026-01-01.txt",
+   "total": 104,
+   "rust": 11,
+   "share": 0.106
+  },
+  {
+   "date": "2026-07-01",
+   "file": "hacker-news-2026-07-01.txt",
+   "total": 260,
+   "rust": 28,
+   "share": 0.108
+  },
+  {
+   "date": "2026-08-01",
+   "file": "hacker-news-2026-08-01.txt",
+   "total": 232,
+   "rust": 16,
+   "share": 0.069
+  },
+  {
+   "date": "2026-09-01",
+   "file": "hacker-news-2026-09-01.txt",
+   "total": 253,
+   "rust": 21,
+   "share": 0.083
+  },
+  {
+   "date": "2026-10-01",
+   "file": "hacker-news-2026-10-01.txt",
+   "total": 216,
+   "rust": 18,
+   "share": 0.083
+  }
+ ],
+ "listings": [
+  {
+   "date": "2019-01-01",
+   "n": 768
+  },
+  {
+   "date": "2019-02-01",
+   "n": 695
+  },
+  {
+   "date": "2019-03-01",
+   "n": 750
+  },
+  {
+   "date": "2019-04-01",
+   "n": 744
+  },
+  {
+   "date": "2019-05-01",
+   "n": 819
+  },
+  {
+   "date": "2019-06-01",
+   "n": 664
+  },
+  {
+   "date": "2019-07-01",
+   "n": 761
+  },
+  {
+   "date": "2019-08-01",
+   "n": 730
+  },
+  {
+   "date": "2019-09-01",
+   "n": 609
+  },
+  {
+   "date": "2019-10-01",
+   "n": 720
+  },
+  {
+   "date": "2019-11-01",
+   "n": 632
+  },
+  {
+   "date": "2019-12-01",
+   "n": 588
+  },
+  {
+   "date": "2020-01-01",
+   "n": 575
+  },
+  {
+   "date": "2020-02-01",
+   "n": 581
+  },
+  {
+   "date": "2020-03-01",
+   "n": 648
+  },
+  {
+   "date": "2020-04-01",
+   "n": 458
+  },
+  {
+   "date": "2020-05-01",
+   "n": 500
+  },
+  {
+   "date": "2020-06-01",
+   "n": 508
+  },
+  {
+   "date": "2020-07-01",
+   "n": 540
+  },
+  {
+   "date": "2020-08-01",
+   "n": 643
+  },
+  {
+   "date": "2020-09-01",
+   "n": 601
+  },
+  {
+   "date": "2020-10-01",
+   "n": 712
+  },
+  {
+   "date": "2020-11-01",
+   "n": 694
+  },
+  {
+   "date": "2020-12-01",
+   "n": 688
+  },
+  {
+   "date": "2021-01-01",
+   "n": 706
+  },
+  {
+   "date": "2021-02-01",
+   "n": 941
+  },
+  {
+   "date": "2021-03-01",
+   "n": 905
+  },
+  {
+   "date": "2021-04-01",
+   "n": 879
+  },
+  {
+   "date": "2021-05-01",
+   "n": 849
+  },
+  {
+   "date": "2021-06-01",
+   "n": 971
+  },
+  {
+   "date": "2021-07-01",
+   "n": 883
+  },
+  {
+   "date": "2021-08-01",
+   "n": 839
+  },
+  {
+   "date": "2021-09-01",
+   "n": 905
+  },
+  {
+   "date": "2021-10-01",
+   "n": 777
+  },
+  {
+   "date": "2021-11-01",
+   "n": 946
+  },
+  {
+   "date": "2021-12-01",
+   "n": 747
+  },
+  {
+   "date": "2022-01-01",
+   "n": 665
+  },
+  {
+   "date": "2022-02-01",
+   "n": 807
+  },
+  {
+   "date": "2022-03-01",
+   "n": 791
+  },
+  {
+   "date": "2022-04-01",
+   "n": 748
+  },
+  {
+   "date": "2022-05-01",
+   "n": 762
+  },
+  {
+   "date": "2022-06-01",
+   "n": 727
+  },
+  {
+   "date": "2022-07-01",
+   "n": 530
+  },
+  {
+   "date": "2022-08-01",
+   "n": 638
+  },
+  {
+   "date": "2022-09-01",
+   "n": 505
+  },
+  {
+   "date": "2022-10-01",
+   "n": 463
+  },
+  {
+   "date": "2022-11-01",
+   "n": 530
+  },
+  {
+   "date": "2022-12-01",
+   "n": 484
+  },
+  {
+   "date": "2023-01-01",
+   "n": 367
+  },
+  {
+   "date": "2023-02-01",
+   "n": 441
+  },
+  {
+   "date": "2023-03-01",
+   "n": 411
+  },
+  {
+   "date": "2023-04-01",
+   "n": 359
+  },
+  {
+   "date": "2023-05-01",
+   "n": 345
+  },
+  {
+   "date": "2023-06-01",
+   "n": 335
+  },
+  {
+   "date": "2023-07-01",
+   "n": 308
+  },
+  {
+   "date": "2023-08-01",
+   "n": 350
+  },
+  {
+   "date": "2023-09-01",
+   "n": 304
+  },
+  {
+   "date": "2023-10-01",
+   "n": 338
+  },
+  {
+   "date": "2023-11-01",
+   "n": 367
+  },
+  {
+   "date": "2023-12-01",
+   "n": 317
+  },
+  {
+   "date": "2024-01-01",
+   "n": 281
+  },
+  {
+   "date": "2024-02-01",
+   "n": 343
+  },
+  {
+   "date": "2024-03-01",
+   "n": 301
+  },
+  {
+   "date": "2024-04-01",
+   "n": 293
+  },
+  {
+   "date": "2024-05-01",
+   "n": 402
+  },
+  {
+   "date": "2024-06-01",
+   "n": 351
+  },
+  {
+   "date": "2024-07-01",
+   "n": 384
+  },
+  {
+   "date": "2024-08-01",
+   "n": 328
+  },
+  {
+   "date": "2024-09-01",
+   "n": 311
+  },
+  {
+   "date": "2024-10-01",
+   "n": 342
+  },
+  {
+   "date": "2024-11-01",
+   "n": 325
+  },
+  {
+   "date": "2024-12-01",
+   "n": 337
+  },
+  {
+   "date": "2025-01-01",
+   "n": 282
+  },
+  {
+   "date": "2025-02-01",
+   "n": 410
+  },
+  {
+   "date": "2025-03-01",
+   "n": 360
+  },
+  {
+   "date": "2025-04-01",
+   "n": 314
+  },
+  {
+   "date": "2025-05-01",
+   "n": 307
+  },
+  {
+   "date": "2025-06-01",
+   "n": 369
+  },
+  {
+   "date": "2025-07-01",
+   "n": 339
+  },
+  {
+   "date": "2025-08-01",
+   "n": 312
+  },
+  {
+   "date": "2025-09-01",
+   "n": 308
+  },
+  {
+   "date": "2025-10-01",
+   "n": 345
+  },
+  {
+   "date": "2025-11-01",
+   "n": 390
+  },
+  {
+   "date": "2025-12-01",
+   "n": 50
+  },
+  {
+   "date": "2026-01-01",
+   "n": 104
+  },
+  {
+   "date": "2026-07-01",
+   "n": 260
+  },
+  {
+   "date": "2026-08-01",
+   "n": 232
+  },
+  {
+   "date": "2026-09-01",
+   "n": 253
+  },
+  {
+   "date": "2026-10-01",
+   "n": 216
+  }
+ ],
+ "rows": [
+  {
+   "grid": "XXXX.XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX..........X...X......X..................X.......",
+   "name": "10x Genomics",
+   "months": 44
+  },
+  {
+   "grid": "...........X.XXXXXXX.......XXXXX..X.XXXXXXXXXXXXX.XXX.XX.XX.X.X....XX..X..X..XX..........",
+   "name": "OneSignal",
+   "months": 42
+  },
+  {
+   "grid": "..................................X.XXXXX.XXXXXX.......XXXXXXXXX.XXXXX..X...XXXXX.X......",
+   "name": "AllSpice",
+   "months": 33
+  },
+  {
+   "grid": "........................X.XXXXXXXXXXXXXXXXXXXXXXXXXX.X..XXX......X.......................",
+   "name": "FlightAware",
+   "months": 32
+  },
+  {
+   "grid": "...XXXXXXXXXXXXXXXX.XXXXXXX..X...XX...XX.X...............................................",
+   "name": "Kraken Digital Asset Exchange",
+   "months": 29
+  },
+  {
+   "grid": "....................................................XXXXXXX.XXXXX.XX.XXXXX.XXX...XX.XXX..",
+   "name": "MixRank (YC S11)",
+   "months": 27
+  },
+  {
+   "grid": "....................X.XXXXXXXXXXXXXXXXXXXXX.XXXXX........................................",
+   "name": "Symmetry Investments",
+   "months": 27
+  },
+  {
+   "grid": "....................XXXXXXX...XXXXXX.XXXX..XXX....X...X..........XX.X..........X.........",
+   "name": "Immunant",
+   "months": 26
+  },
+  {
+   "grid": "..............X..XXXXXXXXX...X.....XXXXXXX..X.X..X....XX........X........................",
+   "name": "Nightwatch.io",
+   "months": 24
+  },
+  {
+   "grid": "XXXXXXXXXXXXXXXXXXXXXXXX.................................................................",
+   "name": "Onai",
+   "months": 24
+  },
+  {
+   "grid": ".....XXXXXXXXXXXX...XXXXXXXXX..XXX.......................................................",
+   "name": "Signal",
+   "months": 24
+  },
+  {
+   "grid": "......XXX....X.........XXXXXXXX...X...XXXX..........XXX..................................",
+   "name": "FullStory",
+   "months": 20
+  }
+ ],
+ "n_companies": 871,
+ "jobs_total": 46717,
+ "blocks": [
+  {
+   "header": "-------------------- 2019-01-01 hacker-news-2019-01-01.txt: 768 21 0.027",
+   "lines": [
+    "4 Fullstack.io | Book author | Remote | Part Time |  https://www.fullstack.io/write-a-book/ ",
+    "12 Prima Assicurazioni (prima.it) | Milan, Italy | Full time | Onsite and italian language required | B"
+   ]
+  },
+  {
+   "header": "-------------------- 2019-02-01 hacker-news-2019-02-01.txt: 695 21 0.030",
+   "lines": [
+    "4 Commure, Inc. | San Francisco, CA / Boston, MA | Rust Engineer | Fulltime | ONSITE We are a stealth ",
+    "17 Maven Securities ( https://www.mavensecurities.com ) | London, UK | Hong Kong | ONSITE Maven is a pr"
+   ]
+  },
+  {
+   "header": "-------------------- 2019-03-01 hacker-news-2019-03-01.txt: 750 23 0.031",
+   "lines": [
+    "6 Commure, Inc. | San Francisco, CA or Boston, MA | Rust Engineer | Fulltime | ONSITE We are a stealth",
+    "27 Kraken Bitcoin Exchange | Software Engineers | Full Time | Remote |  https://jobs.lever.co/kraken  /"
+   ]
+  },
+  {
+   "header": "-------------------- 2019-04-01 hacker-news-2019-04-01.txt: 744 21 0.028",
+   "lines": [
+    "1 Extreme Networks | multiple roles | Shannon, Ireland | Full Time |  https://www.extremenetworks.com/",
+    "10 TrafficLand | Software Engineer | Remote | Full Time TrafficLand builds solutions to distribute live"
+   ]
+  },
+  {
+   "header": "-------------------- 2019-05-01 hacker-news-2019-05-01.txt: 819 22 0.027",
+   "lines": [
+    "8 Commure, Inc. | San Francisco, CA / Boston, MA | Rust Engineer | Fulltime | ONSITE We are a stealth ",
+    "39 LKQD | Senior Software Engineer | Full-Time | Onsite | Austin, TX 78704 or Foothill Ranch, CA 92610 "
+   ]
+  },
+  {
+   "header": "-------------------- 2019-06-01 hacker-news-2019-06-01.txt: 664 24 0.036",
+   "lines": [
+    "72 Commure, Inc. | San Francisco, CA or Boston, MA | Senior Deployment & Ops Engineer; Rust Engineer | ",
+    "107 Medical Science & Computing (MSC) - Help build a world-class DevOps Platform for the National Center"
+   ]
+  },
+  {
+   "header": "-------------------- 2019-07-01 hacker-news-2019-07-01.txt: 761 26 0.034",
+   "lines": [
+    "1 Maven Securities ( https://www.mavensecurities.com ) | London, UK | Hong Kong | ONSITE Maven is a pr",
+    "7 Commure, Inc. | San Francisco, CA or Boston, MA | Rust Engineer | Fulltime | ONSITE We are a stealth"
+   ]
+  },
+  {
+   "header": "-------------------- 2019-08-01 hacker-news-2019-08-01.txt: 730 20 0.027",
+   "lines": [
+    "3 ConsenSys R&D | Senior Software Engineer (Rust) | Full-time | Remote ConsenSys R&D is focused on dev",
+    "21 Commure, Inc. | San Francisco, CA or Montreal, Canada| Rust Engineer (Rust, data pipelines) | Fullti"
+   ]
+  },
+  {
+   "header": "-------------------- 2019-09-01 hacker-news-2019-09-01.txt: 609 21 0.034",
+   "lines": [
+    "3 Commure, Inc. | San Francisco, CA or Cambridge, MA | Rust Engineer | Fulltime | ONSITE We are a stea",
+    "7 Verizon NDR | Denver, CO | Full Time | Onsite (Remote Ok) |  https://enterprise.verizon.com//product"
+   ]
+  },
+  {
+   "header": "-------------------- 2019-10-01 hacker-news-2019-10-01.txt: 720 24 0.033",
+   "lines": [
+    "83 ConsenSys R&D | Senior Software Engineer (Rust) | Full-time | Remote",
+    "90 Onai | | San Jose or New York | FULL TIME, CONTRACTORS, GRADUATE INTERNS, POSTDOCTORAL FELLOWS, ONSI"
+   ]
+  },
+  {
+   "header": "-------------------- 2019-11-01 hacker-news-2019-11-01.txt: 632 25 0.040",
+   "lines": [
+    "1 Commure, Inc. | San Francisco, CA or Cambridge, MA | Rust Engineer | Fulltime | ONSITE We are a stea",
+    "20 Tanium | Emeryville, CA (SF) or Morrisville, NC (RTP) or REMOTE | Full-time, ONSITE & REMOTE Tanium'"
+   ]
+  },
+  {
+   "header": "-------------------- 2019-12-01 hacker-news-2019-12-01.txt: 588 23 0.039",
+   "lines": [
+    "7 Commure, Inc. | San Francisco, CA or Cambridge, MA | Rust Engineer | Fulltime | ONSITE We are a stea",
+    "37 ThoughtWorks Technologies | India - Pune, Bangalore, Hyderabad, Chennai, Mumbai We are passionate te"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-01-01 hacker-news-2020-01-01.txt: 575 21 0.037",
+   "lines": [
+    "5 Commure, Inc. | San Francisco, CA or Cambridge, MA or Montreal | Rust Engineer | Fulltime | ONSITE W",
+    "45 One Codex (YC S14) | San Francisco (Mission) | Software + Scientist Roles | Onsite + Remote |  https"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-02-01 hacker-news-2020-02-01.txt: 581 24 0.041",
+   "lines": [
+    "47 Digivault | Java Developer | London, UK | Full-time | Onsite Digivault ( https://digivault.com ) pro",
+    "72 C Labs | San Francisco, Berlin, and Buenos Aires | Hiring Software Engineers, Mobile Engineers and C"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-03-01 hacker-news-2020-03-01.txt: 648 22 0.034",
+   "lines": [
+    "18 Commure, Inc. | San Francisco, CA or Cambridge, MA or Montreal | Rust Engineers, React Engineers | F",
+    "46 Lightstream | Chicago | Full-time | ONSITE, REMOTE (US) for strong candidates |  https://www.golight"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-04-01 hacker-news-2020-04-01.txt: 458 14 0.031",
+   "lines": [
+    "0 Commure, Inc. | San Francisco, CA or Cambridge, MA or Montreal | Rust Engineers with Enterprise Expe",
+    "45 Onai | | San Jose or New York | FULL TIME, CONTRACTORS, GRADUATE INTERNS, POSTDOCTORAL FELLOWS, VISA"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-05-01 hacker-news-2020-05-01.txt: 500 19 0.038",
+   "lines": [
+    "25 contact systems ( https://www.contactsystems.io/ ) | REMOTE or Los Angeles | Elixir/Erlang Developer",
+    "37 newline (formerly Fullstack.io) | Course author | Remote | Part Time |  https://www.newline.co/write"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-06-01 hacker-news-2020-06-01.txt: 508 15 0.030",
+   "lines": [
+    "1 Elektron | Rust Graphics Engineer | Full-time | Onsite | Gothenburg, Sweden |   https://www.elektron",
+    "78 At Offchain Labs, we\u2019re building a platform to unlock the full potential of smart contracts, making "
+   ]
+  },
+  {
+   "header": "-------------------- 2020-07-01 hacker-news-2020-07-01.txt: 540 19 0.035",
+   "lines": [
+    "13 SoPost // Senior Engineer - Product Team https://jobs.sopost.com/senior-engineer-product-team Compan",
+    "43 Onai | | San Jose or New York | FULL TIME, CONTRACTORS, GRADUATE INTERNS, POSTDOCTORAL FELLOWS, VISA"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-08-01 hacker-news-2020-08-01.txt: 643 28 0.044",
+   "lines": [
+    "0 Informal Systems| Senior Distributed System Engineer (Berlin, Toronto, Remote)| Full Time|",
+    "9 Elektron | Rust Engineer | Full-time | Onsite | Gothenburg, Sweden |  https://www.elektron.se Elektr"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-09-01 hacker-news-2020-09-01.txt: 601 24 0.040",
+   "lines": [
+    "28 Y Combinator Tech Talks & Hiring Mixer on September 10th | Engineering, PM, Sales, Design & More | O",
+    "39 </> Storyscript </> You and AI working together \u2014 progressive NLP and a novel approach to HCI. Our m"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-10-01 hacker-news-2020-10-01.txt: 712 21 0.029",
+   "lines": [
+    "67 mintlayer.org | Rust Senior Software Engineer | Full-Time | Remote RBB Lab is a software engineering",
+    "76 oso | Developer Advocate | New York City (NYC) | Remote or Onsite oso (backed by Sequoia) puts secur"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-11-01 hacker-news-2020-11-01.txt: 694 23 0.033",
+   "lines": [
+    "10 Temporal Technologies | Multiple positions in SEATTLE WA - WORK FROM HOME | FULL-TIME | Temporal off",
+    "40 Ntropy |  https://ntropy.network/  | ML & Backend engineers | SF Bay Area / Remote | Full-time Ntrop"
+   ]
+  },
+  {
+   "header": "-------------------- 2020-12-01 hacker-news-2020-12-01.txt: 688 28 0.041",
+   "lines": [
+    "10 Signavio | Software | Rust/C++/C | DevOps | JS | BPM | Relocation | Berlin | Germany | France | Neth",
+    "67 newline | Course author | Remote | Part Time |  https://www.newline.co/write-with-us "
+   ]
+  },
+  {
+   "header": "-------------------- 2021-01-01 hacker-news-2021-01-01.txt: 706 30 0.042",
+   "lines": [
+    "59 Roblox | San Mateo, CA | Full Time | REMOTE through June 2021 -> ONSITE (pending safety protocols) J",
+    "102 Deta |  https://www.deta.sh  | Berlin or remote (UTC+/-3) | Full-time Positions: Backend (Go, Rust),"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-02-01 hacker-news-2021-02-01.txt: 941 35 0.037",
+   "lines": [
+    "27 Social Technologies |  https://social.network  | Decentralized, Earth | Full-Time | Remote Hey every",
+    "36 FullStory | Sr iOS Engineer | Atlanta or REMOTE (US, Canada, or UK) |  https://www.fullstory.com/ Fu"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-03-01 hacker-news-2021-03-01.txt: 905 38 0.042",
+   "lines": [
+    "8 Digivault | London, UK | Full-time | Remote (UK only) Digivault ( https://digivault.com ) provides c",
+    "39 hyperexponential (hx) | Head of (Back|Front)end Engineering | London/Remote (UK) | Full-time Hurrica"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-04-01 hacker-news-2021-04-01.txt: 879 33 0.038",
+   "lines": [
+    "41 OneSignal | San Mateo, London, New York, Austin | Onsite or Remote | Full Time |  https://onesignal.",
+    "136 Tuned | Remote (Worldwide) | Software Engineer (AWS/Rust/Java/Kotlin/React/Flutter) | Full-time |  h"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-05-01 hacker-news-2021-05-01.txt: 849 37 0.044",
+   "lines": [
+    "30 Informal Systems | Senior Engineering and Product Roles (Berlin, Toronto, Lausanne, Vienna, Remote)|",
+    "63 Tuned | Remote (Worldwide) | Software Engineer (AWS/Rust/Java/Kotlin/React/Flutter) | Full-time |  h"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-06-01 hacker-news-2021-06-01.txt: 971 39 0.040",
+   "lines": [
+    "43 Ntropy |  https://ntropy.network/  | ML & Backend engineers | Remote | Full-time Ntropy is building ",
+    "54 ThoughtWorks India - Pune, Mumbai, Bangalore, Chennai, Gurgaon, Coimbatore, Hyderabad"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-07-01 hacker-news-2021-07-01.txt: 883 38 0.043",
+   "lines": [
+    "9 Kollider |  https://kollider.xyz/  | Junior, Senior Backend Engineers (Rust), DevOps and Quantitativ",
+    "24 MGNR | Lead DevOps Engineer | Full-time | Remote (worldwide) MGNR is a small, very successful propri"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-08-01 hacker-news-2021-08-01.txt: 839 35 0.042",
+   "lines": [
+    "17 Slight | Frontend and Full Stack Engineers | Remote (US/ET-1 to US/ET+6) | Full-time | $140k + equit",
+    "24 ThoughtWorks India - Pune, Mumbai, Bangalore, Chennai, Gurgaon, Coimbatore, Hyderabad Remote: Not in"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-09-01 hacker-news-2021-09-01.txt: 905 51 0.056",
+   "lines": [
+    "23 Lune | Software Engineers, Product Designer | Account Executive | London or REMOTE (London +/- 2 hou",
+    "31 Wingback | Senior Rust Backend Engineer  | Full-Time | REMOTE | Salary: $100k + bonuses |  https://w"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-10-01 hacker-news-2021-10-01.txt: 777 50 0.064",
+   "lines": [
+    "4 AlgoTrading firm | Remote (EU Timezones prefered) | Full-Time | COO, Technical lead One and a half y",
+    "71 Software developers and development manager The SecureDNA project The SecureDNA project seeks to ena"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-11-01 hacker-news-2021-11-01.txt: 946 48 0.051",
+   "lines": [
+    "4 Citymapper | London, UK and Remote | REMOTE, VISA | Various roles Our mission is to make cities usab",
+    "31 Slight | Frontend and Full Stack Engineers | Remote (US/ET-1 to US/ET+6) | Full-time | $140k + equit"
+   ]
+  },
+  {
+   "header": "-------------------- 2021-12-01 hacker-news-2021-12-01.txt: 747 56 0.075",
+   "lines": [
+    "4 Equilibrium | Multiple roles, see below | Globally distributed, REMOTE | Full-time https://equilibri",
+    "12 Oso | Engineering Leader, Software Engineer, Developer Advocate, Product Leader | New York City (NYC"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-01-01 hacker-news-2022-01-01.txt: 665 44 0.066",
+   "lines": [
+    "4 Citymapper | London, UK (Office and Remote) | REMOTE, VISA | Multiple roles Over a near decade we\u2019ve",
+    "36 Stackblitz | Full-time | REMOTE, US, EU timezones |  https://stackblitz.com/careers We're building t"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-02-01 hacker-news-2022-02-01.txt: 807 51 0.063",
+   "lines": [
+    "0 Gro Intelligence | Principal/Senior Software Engineer | NYC or Remote (US/Canada) | Full-time | $150",
+    "10 Citymapper | London, UK (Office and Remote) | REMOTE, VISA | Multiple roles *Technology for Mobility"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-03-01 hacker-news-2022-03-01.txt: 791 46 0.058",
+   "lines": [
+    "55 FlightAware | multiple roles | REMOTE (US timezones) | Houston / US |  https://flightaware.com/about",
+    "72 MLabs is hiring Haskell/Nix/Rust Developers (100% Remote, Worldwide ) We are one of the leading Hask"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-04-01 hacker-news-2022-04-01.txt: 748 45 0.060",
+   "lines": [
+    "18 Oso | Engineering Leader, Software Engineer, Developer Advocate, Product Leader | New York City (NYC",
+    "43 FlightAware | multiple roles | REMOTE (US timezones) | Houston / US |  https://flightaware.com/about"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-05-01 hacker-news-2022-05-01.txt: 762 43 0.056",
+   "lines": [
+    "3 Qualcomm | Austin, TX, USA | Full Time | ONSITE | QEMU https://qualcomm.wd5.myworkdayjobs.com/en-US/",
+    "35 Spruce (YC W21) | Full REMOTE | Multiple Roles | Full-Time | spruceid.com Spruce is hiring programme"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-06-01 hacker-news-2022-06-01.txt: 727 50 0.069",
+   "lines": [
+    "14 Gro Intelligence | Principal/Senior Software Engineer | NYC or Remote (US/Canada) | Full-time | $150",
+    "15 Grafbase ( https://grafbase.com ) | Rust, Serverless, GraphQL, DX | Remote | Full-time Grafbase is a"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-07-01 hacker-news-2022-07-01.txt: 530 25 0.047",
+   "lines": [
+    "0 Gro Intelligence | Principal/Senior Software Engineer | NYC or Remote (US/Canada) | Full-time | $150",
+    "13 Comm | engineering | NYC onsite |  https://comm.app We're a startup based in NYC working on a decent"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-08-01 hacker-news-2022-08-01.txt: 638 33 0.052",
+   "lines": [
+    "32 Gro Intelligence | Principal/Senior Software Engineer | NYC or Remote (US/Canada) | Full-time | $150",
+    "33 Bractlet | Remote/Austin, TX | Full-time | Multiple Roles I am Cofounder & CTO at Bractlet, and we a"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-09-01 hacker-news-2022-09-01.txt: 505 32 0.063",
+   "lines": [
+    "7 Prospective Co. | Engineering & Product | REMOTE (US Only) We're looking for senior product managers",
+    "8 Gro Intelligence | Principal/Senior Software Engineer | NYC or Remote (US/Canada) | Full-time | $150"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-10-01 hacker-news-2022-10-01.txt: 463 30 0.065",
+   "lines": [
+    "6 Gro Intelligence | Principal/Senior Software Engineer | NYC or Remote (US/Canada) | Full-time | $150",
+    "9 AllSpice |  https://allspice.io/  | Boston, MA | Full time | Remote/Onsite | Mid-level - Principal, "
+   ]
+  },
+  {
+   "header": "-------------------- 2022-11-01 hacker-news-2022-11-01.txt: 530 44 0.083",
+   "lines": [
+    "9 Prospective Co. | Engineering & Product | REMOTE (US Only)",
+    "15 Comm | engineering | NYC onsite |  https://comm.app  |  https://comm.page We're a privacy startup ba"
+   ]
+  },
+  {
+   "header": "-------------------- 2022-12-01 hacker-news-2022-12-01.txt: 484 28 0.058",
+   "lines": [
+    "1 PlantingSpace | REMOTE | Full-time |  https://planting.space What we are currently hiring for: * Sen",
+    "7 Comm | engineering | NYC onsite |  https://comm.app  |  https://comm.page We're a privacy startup ba"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-01-01 hacker-news-2023-01-01.txt: 367 23 0.063",
+   "lines": [
+    "2 Symmetry Investments | Many Varied Roles | REMOTE GLOBALLY or VISA (London, Hong Kong, Singapore, Je",
+    "16 Comm | engineering | NYC onsite |  https://comm.app  |  https://comm.page We're a privacy startup ba"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-02-01 hacker-news-2023-02-01.txt: 441 27 0.061",
+   "lines": [
+    "1 Comm | engineering | NYC onsite |  https://comm.app  |  https://comm.page We're a privacy startup ba",
+    "13 PlantingSpace | REMOTE (European timezone) | Full-time |  https://planting.space What we are current"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-03-01 hacker-news-2023-03-01.txt: 411 24 0.058",
+   "lines": [
+    "1 PlantingSpace | REMOTE (European timezone) | Full-time |  https://planting.space What we are current",
+    "6 Comm | engineering | NYC onsite |  https://comm.app  |  https://comm.page We're a privacy startup ba"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-04-01 hacker-news-2023-04-01.txt: 359 20 0.056",
+   "lines": [
+    "9 Tetmon | Data Scientist | Remote | Full-time Flexible hours, minimal meetings, fully remote, publish",
+    "14 Deta | Engineering, AI, DevRel, Design & Go To Market | Hiring Globally |  https://deta.space Come b"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-05-01 hacker-news-2023-05-01.txt: 345 21 0.061",
+   "lines": [
+    "3 Ryzyliant | Remote (US) or Onsite (Birmingham, AL) | Sr. TypeScript Developer | Full-time |  https:/",
+    "12 Replit | US/Canada (Remote) | Full-Time Replit is building the world's most ubiquitous AI-powered pr"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-06-01 hacker-news-2023-06-01.txt: 335 19 0.057",
+   "lines": [
+    "3 Deta | DevRel, Frontend | Berlin, Germany |  https://deta.space Come build the Personal Cloud with u",
+    "8 Smarkets | Full Time | HYBRID - ONSITE (London, UK) We're a modern betting exchange, going technolog"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-07-01 hacker-news-2023-07-01.txt: 308 16 0.052",
+   "lines": [
+    "17 Oso |  https://www.osohq.com Oso is building authorization for the next billion developers. We are b",
+    "45 JetBrains | Software Developer (Kotlin Multiplatform Tooling) | Munich, Berlin, Amsterdam, Prague, C"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-08-01 hacker-news-2023-08-01.txt: 350 18 0.051",
+   "lines": [
+    "18 OneSignal | California, New York, Pennsylvania, Texas, London | Onsite or Remote | Full Time |  http",
+    "30 Materialize | Full-Time | NYC Office or Remote |  https://materialize.com/blog Materialize is a fast"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-09-01 hacker-news-2023-09-01.txt: 304 15 0.049",
+   "lines": [
+    "15 MixRank (YC S11) | Software Engineers | 100% REMOTE (Global) | Full-Time MixRank processes petabytes",
+    "28 Storyteller.ai  https://storyteller.ai  | Multiple Roles | Atlanta, GA + Remote | Full-time We\u2019re bu"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-10-01 hacker-news-2023-10-01.txt: 338 15 0.044",
+   "lines": [
+    "40 OneSignal | California, New York, Pennsylvania, Texas, Utah | Onsite or Remote (Within Supported Sta",
+    "47 WebAI | Software Engineers, Systems Engineers, ML/AI Engineers | Austin, TX (US), Grand Rapids, MI ("
+   ]
+  },
+  {
+   "header": "-------------------- 2023-11-01 hacker-news-2023-11-01.txt: 367 14 0.038",
+   "lines": [
+    "32 Cordial | San Diego, CA | full-time | US | Southern California only REMOTE | Salary: $150k-$300k + e",
+    "59 OneSignal | California, New York, Pennsylvania, Texas, Utah | Onsite or Remote (Within Supported Sta"
+   ]
+  },
+  {
+   "header": "-------------------- 2023-12-01 hacker-news-2023-12-01.txt: 317 16 0.050",
+   "lines": [
+    "27 Datadog | Senior Software Engineer | NYC/Paris/Madrid | Full-Time | Static Analysis",
+    "60 GitHub - code search | Staff/Principal Software Engineers | REMOTE (US/UK/Germany) | Full-time Helpi"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-01-01 hacker-news-2024-01-01.txt: 281 13 0.046",
+   "lines": [
+    "4 QuestDB | Core Database Engineer (Java, C++, Rust) | full time | Remote |  https://questdb.io/ About",
+    "22 MixRank (YC S11) | Software Engineers | 100% REMOTE (Global) | Full-Time MixRank processes petabytes"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-02-01 hacker-news-2024-02-01.txt: 343 16 0.047",
+   "lines": [
+    "7 Oddity.ai | Rust Developer | Full-time | On-site Utrecht, the Netherlands At Oddity.ai, we are leadi",
+    "50 Qdrant | Open Source Vector DB | Remote | Full-time |  https://qdrant.tech SRE, Engineering Manager,"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-03-01 hacker-news-2024-03-01.txt: 301 21 0.070",
+   "lines": [
+    "20 SpruceID (YC W21) | Full REMOTE | Multiple Roles | Full-Time | spruceid.com Spruce lets users contro",
+    "23 GitButler | Senior <Rust | TypeScript | Ruby> Engineer | Full-time | Onsite Berlin We are a small te"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-04-01 hacker-news-2024-04-01.txt: 293 18 0.061",
+   "lines": [
+    "4 MONUMENTAL |  https://www.monumental.co/  | Amsterdam, The Netherlands | Full Time | Onsite We're bu",
+    "29 Matic Robots | Mountain View, CA | Full-time | Onsite | https://maticrobots.com/ Hardware Positions:"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-05-01 hacker-news-2024-05-01.txt: 402 26 0.065",
+   "lines": [
+    "3 PostEra | Lead Software Engineer, Platform | Remote (US) | Full-time | 180k-200k + equity",
+    "10 Apple | Cupertino, California or London, UK | Full-time | Hybrid work (3 days in office) | Rust + Di"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-06-01 hacker-news-2024-06-01.txt: 351 21 0.060",
+   "lines": [
+    "5 PostEra | Lead Software Engineer, Platform | Remote (US) | Full-time | 180k-200k + equity My team at",
+    "30 https://prospective.co/  | Software Engineers | Full time | Remote only, US only | NYC Hello! We are"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-07-01 hacker-news-2024-07-01.txt: 384 21 0.055",
+   "lines": [
+    "21 AllSpice |  https://allspice.io/  | Boston, MA / SF or Remote/Hybrid | Full time | Sr. - Principal |",
+    "36 bloop (YC S21) | Product Engineer (Rust, AI) | Onsite London, UK We're combining LLMs and transpiler"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-08-01 hacker-news-2024-08-01.txt: 328 26 0.079",
+   "lines": [
+    "0 Channable | Utrecht, Netherlands | HYBRID / ONSITE |  https://jobs.channable.com/working-at-channabl",
+    "17 MONUMENTAL |  https://www.monumental.co/  | Amsterdam, The Netherlands | Full Time | Onsite We\u2019re cr"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-09-01 hacker-news-2024-09-01.txt: 311 23 0.074",
+   "lines": [
+    "7 Channable | Utrecht, Netherlands | HYBRID / ONSITE |  https://jobs.channable.com/working-at-channabl",
+    "19 MONUMENTAL |  https://www.monumental.co/  | Amsterdam, The Netherlands | Full Time | Onsite We\u2019re cr"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-10-01 hacker-news-2024-10-01.txt: 342 23 0.067",
+   "lines": [
+    "4 Channable | Utrecht, Netherlands | HYBRID / ONSITE |  https://jobs.channable.com/working-at-channabl",
+    "29 Smarkets | Full Time | Hybrid - Onsite (London, UK) Smarkets is a betting exchange for sports and po"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-11-01 hacker-news-2024-11-01.txt: 325 20 0.062",
+   "lines": [
+    "1 Channable | Utrecht, Netherlands | HYBRID / ONSITE |  https://jobs.channable.com/working-at-channabl",
+    "19 Provable | New York / San Francisco, Hybrid (in office 3-5 days a week) | Full-Time | Senior Softwar"
+   ]
+  },
+  {
+   "header": "-------------------- 2024-12-01 hacker-news-2024-12-01.txt: 337 18 0.053",
+   "lines": [
+    "7 Channable | Utrecht, Netherlands | HYBRID / ONSITE |  https://jobs.channable.com/working-at-channabl",
+    "41 Packfleet | Hybrid Remote (London, UK) | Full-time | Multiple roles At Packfleet we\u2019re bringing the "
+   ]
+  },
+  {
+   "header": "-------------------- 2025-01-01 hacker-news-2025-01-01.txt: 282 18 0.064",
+   "lines": [
+    "9 MixRank (YC S11) | Software Engineers | 100% REMOTE (Global) | Full-Time MixRank processes petabytes",
+    "65 MONUMENTAL |  https://www.monumental.co/  | Amsterdam, The Netherlands | Full Time | Onsite We\u2019re cr"
+   ]
+  },
+  {
+   "header": "-------------------- 2025-02-01 hacker-news-2025-02-01.txt: 410 29 0.071",
+   "lines": [
+    "14 Myndstream | Hybrid London, UK | Full time |  https://myndstream.com Music for health and wellbeing ",
+    "17 Packfleet | Hybrid Remote (London, UK) | Full-time | Multiple roles At Packfleet we\u2019re bringing the "
+   ]
+  },
+  {
+   "header": "-------------------- 2025-03-01 hacker-news-2025-03-01.txt: 360 19 0.053",
+   "lines": [
+    "36 yeet | Chicago, IL / Remote | Full-Time Building a dynamic runtime on top of the Linux BPF sub-syste",
+    "53 bloop (YC S21) | Software Engineer (Rust, AI); Compiler Engineer (Rust, Static Analysis) | Onsite Lo"
+   ]
+  },
+  {
+   "header": "-------------------- 2025-04-01 hacker-news-2025-04-01.txt: 314 25 0.080",
+   "lines": [
+    "20 Channable | Utrecht, Netherlands | HYBRID / ONSITE |  https://jobs.channable.com/working-at-channabl",
+    "28 Neon \u2014 Ship Faster with Postgres ( https://neon.tech ) | Remote | Full Time Neon is a distributed te"
+   ]
+  },
+  {
+   "header": "-------------------- 2025-05-01 hacker-news-2025-05-01.txt: 307 34 0.111",
+   "lines": [
+    "4 Raileasy | Junior Backend Software Engineer | Remote (company based in London) | Permanent/PAYE | Mu",
+    "21 Fullstory | Atlanta or Remote (US, Colombia, Brazil) |  https://www.fullstory.com/ Fullstory provide"
+   ]
+  },
+  {
+   "header": "-------------------- 2025-06-01 hacker-news-2025-06-01.txt: 369 32 0.087",
+   "lines": [
+    "15 Fullstory | Atlanta or Remote (US or Colombia) |  https://www.fullstory.com/ Fullstory provides priv",
+    "21 Ambient | Remote | Full-Time | Principal Rust Engineer, Lead AI Researcher, Principal Python Enginee"
+   ]
+  },
+  {
+   "header": "-------------------- 2025-07-01 hacker-news-2025-07-01.txt: 339 26 0.077",
+   "lines": [
+    "5 Privacy-focused AI Project | Founding Engineer | Remote - Europe (UTC-1 to UTC+3) | Full-time | Stro",
+    "9 Citymapper by Via | London, UK and New York, USA | Onsite or Hybrid | VISA We\u2019re on a mission to hel"
+   ]
+  },
+  {
+   "header": "-------------------- 2025-08-01 hacker-news-2025-08-01.txt: 312 27 0.087",
+   "lines": [
+    "14 Frequenz Energy-as-a-Service GmbH | Full-Time | Berlin/Hybrid-Possible, Germany We are a technology ",
+    "29 Broadn Inc |  https://www.broadn.io  | Founding engineer | NYC - USA | Full-time | ONSITE in NYC - U"
+   ]
+  },
+  {
+   "header": "-------------------- 2025-09-01 hacker-news-2025-09-01.txt: 308 20 0.065",
+   "lines": [
+    "3 Revere Defense Technologies - Autonomous Networks and Infrastructure San Francisco (Dogpatch) | On-s",
+    "5 Proton | AI Engineer | Geneva, Paris, London, Barcelona, Prague, Taipei, EU Remote | Full time We re"
+   ]
+  },
+  {
+   "header": "-------------------- 2025-10-01 hacker-news-2025-10-01.txt: 345 25 0.072",
+   "lines": [
+    "9 Channable | Utrecht, Netherlands | ONSITE Channable is a fast-growing B2B SaaS platform that offers ",
+    "35 Frequenz Energy-as-a-Service GmbH | Full-Time | Berlin/Hybrid-Possible, Germany We are a technology "
+   ]
+  },
+  {
+   "header": "-------------------- 2025-11-01 hacker-news-2025-11-01.txt: 390 23 0.059",
+   "lines": [
+    "1 FetLife | Senior DevOps Engineer | Full-Time | Remote | 115k - 180k USD -  https://fetlife.com/jobs/",
+    "21 Frequenz Energy-as-a-Service GmbH | Full-Time | Berlin/Hybrid-Possible, Germany"
+   ]
+  },
+  {
+   "header": "-------------------- 2025-12-01 hacker-news-2025-12-01.txt: 50 2 0.040",
+   "lines": [
+    "33 Zed Industries | North America, South America, Europe REMOTE |  https://zed.dev/ Zed is a company fo",
+    "37 Citymapper by Via | London, UK | Onsite or Hybrid (London, UK and New York, USA) | VISA Our mission:"
+   ]
+  },
+  {
+   "header": "-------------------- 2026-01-01 hacker-news-2026-01-01.txt: 104 11 0.106",
+   "lines": [
+    "3 FetLife | Senior DevOps Engineer | Full-Time | Remote | 115k - 180k USD -  https://fetlife.com/jobs/",
+    "14 Kyber | Low-level Developers | Paris area (hybrid) and Remote in Europe | Full-time | kyber.media Ky"
+   ]
+  },
+  {
+   "header": "-------------------- 2026-07-01 hacker-news-2026-07-01.txt: 260 28 0.108",
+   "lines": [
+    "5 Anori Tech | Embedded Rust Engineer | Hamburg, Germany | HYBRID | Full-time |  http://anoritech.com/",
+    "9 FUTO |  https://futo.tech  | Austin, TX | REMOTE(Worldwide) or ONSITE | Full Time FUTO is an organiz"
+   ]
+  },
+  {
+   "header": "-------------------- 2026-08-01 hacker-news-2026-08-01.txt: 232 16 0.069",
+   "lines": [
+    "6 Senzing | Platform Engineer | Remote (USA) | Full-Time Senzing builds enterprise entity-resolution S",
+    "36 Legion Intelligence | Senior/Staff Backend Engineer | REMOTE (US) Legion is building a platform for "
+   ]
+  },
+  {
+   "header": "-------------------- 2026-09-01 hacker-news-2026-09-01.txt: 253 21 0.083",
+   "lines": [
+    "6 Smarkets ( https://www.smarkets.com ) | Full Time | Hybrid - Onsite (London, UK) Smarkets runs one o",
+    "8 yeet | Chicago, IL / Remote | Full-Time Building a dynamic runtime on top of the Linux BPF sub-syste"
+   ]
+  },
+  {
+   "header": "-------------------- 2026-10-01 hacker-news-2026-10-01.txt: 216 18 0.083",
+   "lines": [
+    "14 Smarkets ( https://www.smarkets.com ) | Full Time | Hybrid - Onsite (London, UK) Smarkets runs one o",
+    "15 Mainmatter ( https://mainmatter.com/rust-consulting/ ) | REMOTE (EU) | Lead Rust Engineering Consult"
+   ]
+  }
+ ],
+ "sample_html": "Prima Assicurazioni (prima.it) | Milan, Italy | Full time | Onsite and italian language required | Backend&#x2F;Frontend&#x2F;Fullstack&#x2F;DevOps | <a href=\"https:&#x2F;&#x2F;www.prima.it&#x2F;carriera\" rel=\"nofollow\">https:&#x2F;&#x2F;www.prima.it&#x2F;carriera</a><p>We are a team of really smart people working in a very well funded startup trying to disrupt insurance in Italy by using technology as our main competitive advantage.\nWe employ a micro service architecture (10s of them are in production atm), Docker and AWS.<p>Most of our micro services are written in Elixir, we also have some Ruby, Haskell, Python and Rust in production besides a legacy Symfony 2 application, while on the fr",
+ "sample_flat": "Prima Assicurazioni (prima.it) | Milan, Italy | Full time | Onsite and italian language required | Backend/Frontend/Fullstack/DevOps |  https://www.prima.it/carriera We are a team of really smart people working in a very well funded startup trying to disrupt insurance in Italy by using technology as our main competitive advantage.\tWe employ a micro service architecture (10s of them are in production atm), Docker and AWS. Most of our micro services are written in Elixir, we also have some Ruby, Haskell, Python and Rust in production besides a legacy Symfony 2 application, while on the front end side we are mainly using Elm. We have a lot of automation in place, we run a pretty comprehensive t"
+}

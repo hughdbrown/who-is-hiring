@@ -1,0 +1,1 @@
+HN hiring threads shrank 55% from 2019 to 2025, and the share of posts asking for Rust went from 3.2% to 7.4%. Peak month: 11.1% in May 2025. Counted with one regex over 46,717 posts.

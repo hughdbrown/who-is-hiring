@@ -1,0 +1,1 @@
+Eight years of HN "Who is hiring?" threads (89 months, 46,717 posts) pulled from the Algolia API and flattened to one job per line, so grep finally works on the job market. who-is-hiring: ./run_all.sh
