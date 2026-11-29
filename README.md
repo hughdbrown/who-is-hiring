@@ -1,6 +1,13 @@
 # Purpose
 Download the monthly "Who Is Hiring?" posts from Hacker News. Use the JSON feed instead of extracting HTML.
 
+# Brag videos
+Twenty-second tours of what this repo does, built from its real output ([details](brag/README.md)):
+
+- [The archive](brag/archive/brag.mp4): download every "Who Is Hiring?" thread since 2019 and flatten it to one job per line
+- [The Rust trend](brag/rust-trend/brag.mp4): the share of postings that mention Rust, month by month
+- [Who hires Rust](brag/rust-timeline/brag.mp4): which companies keep posting Rust jobs, as a company-by-month grid
+
 # Installation
 This project uses [uv](https://docs.astral.sh/uv/) for Python environment management.
 
