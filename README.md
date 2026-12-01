@@ -2,11 +2,19 @@
 Download the monthly "Who Is Hiring?" posts from Hacker News. Use the JSON feed instead of extracting HTML.
 
 # Brag videos
-Twenty-second tours of what this repo does, built from its real output ([details](brag/README.md)):
+Twenty-second tours of what this repo does, built from its real output ([details](brag/README.md)). Click a poster to play the video in the browser.
 
-- [The archive](brag/archive/brag.mp4): download every "Who Is Hiring?" thread since 2019 and flatten it to one job per line
-- [The Rust trend](brag/rust-trend/brag.mp4): the share of postings that mention Rust, month by month
-- [Who hires Rust](brag/rust-timeline/brag.mp4): which companies keep posting Rust jobs, as a company-by-month grid
+[<img src="brag/archive/brag.jpg" width="480" alt="Play: The archive">](https://hughdbrown.github.io/who-is-hiring/brag/archive/brag.mp4)
+
+**[The archive](https://hughdbrown.github.io/who-is-hiring/brag/archive/brag.mp4)**: download every "Who Is Hiring?" thread since 2019 and flatten it to one job per line
+
+[<img src="brag/rust-trend/brag.jpg" width="480" alt="Play: The Rust trend">](https://hughdbrown.github.io/who-is-hiring/brag/rust-trend/brag.mp4)
+
+**[The Rust trend](https://hughdbrown.github.io/who-is-hiring/brag/rust-trend/brag.mp4)**: the share of postings that mention Rust, month by month
+
+[<img src="brag/rust-timeline/brag.jpg" width="480" alt="Play: Who hires Rust">](https://hughdbrown.github.io/who-is-hiring/brag/rust-timeline/brag.mp4)
+
+**[Who hires Rust](https://hughdbrown.github.io/who-is-hiring/brag/rust-timeline/brag.mp4)**: which companies keep posting Rust jobs, as a company-by-month grid
 
 # Installation
 This project uses [uv](https://docs.astral.sh/uv/) for Python environment management.
